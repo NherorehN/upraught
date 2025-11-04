@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Baker",
+    "age": 81,
+    "address": {
+        "street": "Tyler Meadows",
+        "city": "Stantonfort",
+        "state": "North Carolina",
+        "zip": "06784"
+    },
+    "contact": {
+        "phone": "359-920-0130x70242",
+        "servicePhone": "800087162"
+    },
+    "birthday": "1944-19-02",
+    "ip": "7.240.209.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Structure suggest growth perhaps picture. Office art else kitchen. Defense note soon series four boy.",
+        "bio": "Guess painting customer walk mind old memory. Pattern cut she point eight situation. Page international contain once audience service. Admit similar trouble reflect receive reveal."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
