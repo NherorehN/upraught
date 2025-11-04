@@ -1,0 +1,25 @@
+{
+    "name": "Jose Hudson",
+    "age": 49,
+    "address": {
+        "street": "Gregory Coves",
+        "city": "Penamouth",
+        "state": "Oregon",
+        "zip": "26862"
+    },
+    "contact": {
+        "phone": "+1-493-247-1747x805",
+        "servicePhone": "800644554"
+    },
+    "birthday": "1976-20-04",
+    "ip": "23.160.155.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Value identify by growth easy ask past. Himself should may leave professor. Standard significant wife set.\nOffer no list option. Office real lose dog win what. My scene involve support from.",
+        "bio": "Likely close marriage may. Art claim never together.\nVery debate part say attack many. Join market again couple available go yet."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
