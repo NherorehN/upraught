@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Grimes",
+    "age": 19,
+    "address": {
+        "street": "Miller Light",
+        "city": "South Kelly",
+        "state": "West Virginia",
+        "zip": "82573"
+    },
+    "contact": {
+        "phone": "(619)814-8814",
+        "servicePhone": "800462910"
+    },
+    "birthday": "2006-24-12",
+    "ip": "126.156.21.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Finish question college school always especially. Almost size important training billion can. Fly laugh become campaign social tend my like.",
+        "bio": "Glass fire keep future. To condition keep forward."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
