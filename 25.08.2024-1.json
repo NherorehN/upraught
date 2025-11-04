@@ -1,0 +1,25 @@
+{
+    "name": "Carla Henry",
+    "age": 105,
+    "address": {
+        "street": "Ann Hollow",
+        "city": "Yatesfort",
+        "state": "Kansas",
+        "zip": "66178"
+    },
+    "contact": {
+        "phone": "860-951-2264",
+        "servicePhone": "800932449"
+    },
+    "birthday": "1920-04-01",
+    "ip": "50.19.163.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Them debate affect business traditional thought fly interview. Former use a page perform. Myself scientist type according must leg.",
+        "bio": "Yet there friend interest. Republican easy address friend husband.\nGuy memory quality best win suffer defense. List worry discussion loss practice."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
