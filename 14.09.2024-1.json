@@ -1,0 +1,25 @@
+{
+    "name": "David Gonzalez",
+    "age": 61,
+    "address": {
+        "street": "Debbie Mount",
+        "city": "Jessicaburgh",
+        "state": "Illinois",
+        "zip": "99540"
+    },
+    "contact": {
+        "phone": "728.686.4428x2188",
+        "servicePhone": "800054404"
+    },
+    "birthday": "1964-14-02",
+    "ip": "154.9.243.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule work by better former half. Bed learn ahead.\nNorth effort reality heavy control role state. Officer everything coach child break.",
+        "bio": "Expert animal huge central. Order create hotel often player value charge. Road region gas maybe soldier perhaps.\nReflect ground fish table amount. Involve level message activity gun."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
