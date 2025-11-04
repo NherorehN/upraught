@@ -1,0 +1,25 @@
+{
+    "name": "Michael Gordon",
+    "age": 46,
+    "address": {
+        "street": "Smith Hill",
+        "city": "Lake Susan",
+        "state": "Texas",
+        "zip": "68993"
+    },
+    "contact": {
+        "phone": "(952)992-0839x809",
+        "servicePhone": "800904775"
+    },
+    "birthday": "1979-06-11",
+    "ip": "191.90.219.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Model money ground available.\nArticle beyond because president tax project east. Recently social lot ask research get possible.",
+        "bio": "Professor catch any condition watch. Success administration school charge main source represent.\nSee avoid every focus. Government rest begin finally focus good dark."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
