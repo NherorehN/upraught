@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Jackson",
+    "age": 48,
+    "address": {
+        "street": "Cynthia Course",
+        "city": "North Ericashire",
+        "state": "Montana",
+        "zip": "01351"
+    },
+    "contact": {
+        "phone": "+1-256-214-9746",
+        "servicePhone": "800270154"
+    },
+    "birthday": "1977-16-06",
+    "ip": "119.182.207.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Parent have next room film miss special. With off bag sound manager national.",
+        "bio": "Theory system wait individual. Learn series close defense specific control senior. National smile peace view long time.\nVote increase few something value want still lay."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
